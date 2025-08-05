@@ -1,3 +1,13 @@
+
+<img width="354" height="723" alt="image" src="https://github.com/user-attachments/assets/29304bdc-d63b-447c-99de-7771e80a12c0" />
+<img width="342" height="693" alt="image" src="https://github.com/user-attachments/assets/3344a8d2-2178-47bd-9b3c-58283038096f" />
+
+<img width="366" height="713" alt="image" src="https://github.com/user-attachments/assets/12ccfede-148f-4fed-8dd1-9287f7681fb4" />
+
+<img width="364" height="719" alt="image" src="https://github.com/user-attachments/assets/07bc8deb-c099-49d9-ad8b-0f6e58875dcf" />
+<img width="364" height="719" alt="image" src="https://github.com/user-attachments/assets/c777fd9b-c596-484e-b15e-5c2dd993821d" />
+<img width="355" height="764" alt="image" src="https://github.com/user-attachments/assets/1d760eb3-e575-4f3a-9b29-39bf30316a14" />
+
 <!--
  * @Author: wangdazhuang
  * @Date: 2024-09-27 20:48:32
@@ -7,9 +17,16 @@
  * @FilePath: /years_old_16/README.md
 -->
 
+
+
 cd 到当前路径
 flutter pub get
 dart run build_runner watch --delete-conflicting-outputs
+
+cd scripts 
+sh auto_assets.sh
+
+
 然后再 flutter run
 
 当在 ios 设备或者模拟器上 run 不起来的时候 cd 到 ios 目录下 并运行 pod install 命令，
